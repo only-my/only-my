@@ -50,13 +50,7 @@
 
 ## GitHub Stats
 
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=only-my&show_icons=true&bg_color=101010&title_color=E10600&text_color=FFFFFF&icon_color=E10600&border_color=333333)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=only-my&layout=compact&bg_color=101010&title_color=E10600&text_color=FFFFFF&border_color=333333)
-
-</div>
+[Repositórios / Repositories](https://github.com/only-my?tab=repositories) · [Atividade / Activity](https://github.com/only-my?tab=overview)
 
 ## Tech stack
 

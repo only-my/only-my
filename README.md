@@ -1,16 +1,33 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**only-my/only-my** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=101010&height=190&section=header&text=Kralh4%27s%20Labs&fontSize=48&fontColor=FFFFFF&desc=Android%20%7C%20Linux%20%7C%20Development&descSize=17&descAlignY=70" />
 
-Here are some ideas to get you started:
+![Status](https://img.shields.io/badge/STATUS-In%20Development-E10600?style=for-the-badge)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## About
+
+- Android customization and development
+- Linux enthusiast
+- Building **Kralh4's Labs**
+- Exploring performance and interfaces
+
+## Projects
+
+**Kralh4's Labs** — Android customization and performance tools.
+
+## Tech stack
+
+![Android](https://img.shields.io/badge/Android-101010?style=for-the-badge&logo=android&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-101010?style=for-the-badge&logo=linux&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-101010?style=for-the-badge&logo=kotlin&logoColor=E10600)
+![Git](https://img.shields.io/badge/Git-101010?style=for-the-badge&logo=git&logoColor=E10600)
+
+---
+
+<div align="center">
+
+**Kralh4's Labs** · Build. Customize. Optimize.
+
+</div>
